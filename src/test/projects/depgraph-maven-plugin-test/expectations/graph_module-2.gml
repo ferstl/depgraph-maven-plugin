@@ -1,4 +1,5 @@
 graph [
+directed 1
 node [
 id "com.github.ferstl:module-2:jar"
 label "com.github.ferstl

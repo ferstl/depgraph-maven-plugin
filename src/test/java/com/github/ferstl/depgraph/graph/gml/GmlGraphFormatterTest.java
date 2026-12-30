@@ -46,6 +46,7 @@ class GmlGraphFormatterTest {
 
     // assert
     String expected = "graph [\n"
+        + "directed 1\n"
         + "node [\n"
         + "id \"id1\"\n"
         + "label \"name1\"\n"
