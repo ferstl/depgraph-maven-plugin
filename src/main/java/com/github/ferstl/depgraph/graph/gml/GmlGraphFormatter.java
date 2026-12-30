@@ -28,6 +28,7 @@ public class GmlGraphFormatter implements GraphFormatter {
   public String format(String graphName, Collection<Node<?>> nodes, Collection<Edge> edges) {
     StringBuilder result = new StringBuilder();
     result.append("graph [\n");
+    result.append("directed 1\n");
 
     //output nodes
     for (Node<?> node : nodes) {
